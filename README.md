@@ -50,5 +50,3 @@ A rota dinâmica `/item/:id` abre a página `Detalhes`, que usa `useParams()` pa
 No **HTML tradicional**, cada página é um arquivo. Ao clicar em um link, o navegador faz uma **nova requisição ao servidor**, que devolve outro `.html`, e **recarrega tudo** (HTML, CSS e JS). Há uma tela em branco entre as páginas e o estado da aplicação se perde.
 
 Em uma **SPA com React Router**, o servidor entrega **um único HTML** e o JavaScript é carregado uma vez. Ao navegar, o React Router **intercepta o clique**, atualiza a URL pela History API e **troca apenas os componentes** exibidos, **sem recarregar** a página. A navegação é mais rápida e fluida e o estado pode ser mantido. Em contrapartida, o servidor precisa devolver o `index.html` para qualquer rota (fallback) e o SEO exige mais cuidado.
-
-ório no topo deste README e na entrega.
