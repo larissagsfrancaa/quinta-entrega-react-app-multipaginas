@@ -2,7 +2,7 @@
 
 Projeto de estudo sobre **roteamento em SPA** com React Router e **Tailwind CSS** responsivo.
 
-**Repositório:** `COLE-AQUI-O-LINK-DO-SEU-GITHUB`
+Repositório: (https://github.com/larissagsfrancaa/quinta-entrega-react-app-multipaginas.git
 
 ## Como rodar
 
