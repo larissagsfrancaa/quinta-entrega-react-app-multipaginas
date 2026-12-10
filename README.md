@@ -51,15 +51,4 @@ No **HTML tradicional**, cada página é um arquivo. Ao clicar em um link, o nav
 
 Em uma **SPA com React Router**, o servidor entrega **um único HTML** e o JavaScript é carregado uma vez. Ao navegar, o React Router **intercepta o clique**, atualiza a URL pela History API e **troca apenas os componentes** exibidos, **sem recarregar** a página. A navegação é mais rápida e fluida e o estado pode ser mantido. Em contrapartida, o servidor precisa devolver o `index.html` para qualquer rota (fallback) e o SEO exige mais cuidado.
 
-## Como publicar no GitHub
-
-```bash
-git init
-git add .
-git commit -m "App multi-paginas com React Router e Tailwind"
-git branch -M main
-git remote add origin https://github.com/SEU-USUARIO/app-multipaginas.git
-git push -u origin main
-```
-
-Depois, cole o link do repositório no topo deste README e na entrega.
+ório no topo deste README e na entrega.
